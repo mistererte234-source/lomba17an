@@ -1,0 +1,16 @@
+{
+  "node": {
+    "40580c7a1628df27cbbe1e61a3c4b9f8ca84716fdc": {
+      "workers": {
+        "app/register/page": {
+          "moduleId": 80233,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "registerHousehold",
+      "filename": "src/actions/registration.ts"
+    }
+  },
+  "edge": {}
+}

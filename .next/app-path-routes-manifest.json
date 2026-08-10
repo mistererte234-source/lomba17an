@@ -1,0 +1,17 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/admin/checkin/page": "/admin/checkin",
+  "/admin/doorprize/page": "/admin/doorprize",
+  "/admin/export/page": "/admin/export",
+  "/admin/households/page": "/admin/households",
+  "/admin/login/page": "/admin/login",
+  "/admin/page": "/admin",
+  "/admin/participants/page": "/admin/participants",
+  "/admin/settings/page": "/admin/settings",
+  "/api/export/route": "/api/export",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/",
+  "/register/page": "/register",
+  "/success/[id]/page": "/success/[id]"
+}

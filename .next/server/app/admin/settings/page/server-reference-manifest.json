@@ -1,0 +1,38 @@
+{
+  "node": {
+    "0042522cebbf0537c076b272695498587ffdc1453c": {
+      "workers": {
+        "app/admin/settings/page": {
+          "moduleId": 66484,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "logoutAction",
+      "filename": "src/actions/auth.ts"
+    },
+    "00b108eda4b6218e5c4020acb867f404991974c3de": {
+      "workers": {
+        "app/admin/settings/page": {
+          "moduleId": 66484,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "getEventSettings",
+      "filename": "src/actions/settings.ts"
+    },
+    "403d454a8fd369605929f605661274bc2a4b0ccfe2": {
+      "workers": {
+        "app/admin/settings/page": {
+          "moduleId": 66484,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "updateEventSettings",
+      "filename": "src/actions/settings.ts"
+    }
+  },
+  "edge": {}
+}

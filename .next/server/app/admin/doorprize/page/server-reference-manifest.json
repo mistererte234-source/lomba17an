@@ -1,0 +1,60 @@
+{
+  "node": {
+    "0042522cebbf0537c076b272695498587ffdc1453c": {
+      "workers": {
+        "app/admin/doorprize/page": {
+          "moduleId": 72762,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "logoutAction",
+      "filename": "src/actions/auth.ts"
+    },
+    "00848fba02c29d60470f39916aaa73e1073674e0a5": {
+      "workers": {
+        "app/admin/doorprize/page": {
+          "moduleId": 72762,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "getPrizes",
+      "filename": "src/actions/doorprize.ts"
+    },
+    "4042ccd8b545683f90dcbafe50cf5af3999e0d9e99": {
+      "workers": {
+        "app/admin/doorprize/page": {
+          "moduleId": 72762,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "addPrize",
+      "filename": "src/actions/doorprize.ts"
+    },
+    "40bac8a40fbc005350fb88528934480588331c1095": {
+      "workers": {
+        "app/admin/doorprize/page": {
+          "moduleId": 72762,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "removePrize",
+      "filename": "src/actions/doorprize.ts"
+    },
+    "4073590db9367912c9cfa57ef52c146a69e00a8961": {
+      "workers": {
+        "app/admin/doorprize/page": {
+          "moduleId": 72762,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "drawWinner",
+      "filename": "src/actions/doorprize.ts"
+    }
+  },
+  "edge": {}
+}

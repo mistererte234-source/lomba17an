@@ -1,0 +1,17 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/checkin/page": "app/admin/checkin/page.js",
+  "/admin/doorprize/page": "app/admin/doorprize/page.js",
+  "/admin/export/page": "app/admin/export/page.js",
+  "/admin/households/page": "app/admin/households/page.js",
+  "/admin/login/page": "app/admin/login/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/admin/participants/page": "app/admin/participants/page.js",
+  "/admin/settings/page": "app/admin/settings/page.js",
+  "/api/export/route": "app/api/export/route.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js",
+  "/register/page": "app/register/page.js",
+  "/success/[id]/page": "app/success/[id]/page.js"
+}

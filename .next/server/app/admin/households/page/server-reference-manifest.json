@@ -1,0 +1,49 @@
+{
+  "node": {
+    "0042522cebbf0537c076b272695498587ffdc1453c": {
+      "workers": {
+        "app/admin/households/page": {
+          "moduleId": 4965,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "logoutAction",
+      "filename": "src/actions/auth.ts"
+    },
+    "40999fd4a90029cc05753fdc66fd4ce35a89b589a4": {
+      "workers": {
+        "app/admin/households/page": {
+          "moduleId": 4965,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "getHouseholds",
+      "filename": "src/actions/admin.ts"
+    },
+    "40ae392ca34deb5bae484fbf0c283d733dc953ee46": {
+      "workers": {
+        "app/admin/households/page": {
+          "moduleId": 4965,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "deleteHousehold",
+      "filename": "src/actions/admin.ts"
+    },
+    "605bd2c3a6a3065cc246cd229ec3b12540fc3e3296": {
+      "workers": {
+        "app/admin/households/page": {
+          "moduleId": 4965,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "updateHousehold",
+      "filename": "src/actions/admin.ts"
+    }
+  },
+  "edge": {}
+}
