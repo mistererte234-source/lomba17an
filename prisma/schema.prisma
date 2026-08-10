@@ -1,0 +1,56 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model EventSettings {
+  id        String   @id @default("main")
+  eventName String   @default("HUT RI KE-81 Griya Airlangga")
+  eventDate String   @default("")
+  eventTime String   @default("08:00")
+  location  String   @default("Lapangan Griya Airlangga")
+  updatedAt DateTime @updatedAt
+}
+
+model Admin {
+  id       String @id @default(cuid())
+  username String @unique
+  password String
+}
+
+model Household {
+  id           String        @id @default(cuid())
+  houseNumber  String        @unique
+  headName     String
+  phone        String
+  createdAt    DateTime      @default(now())
+  participants Participant[]
+}
+
+model Participant {
+  id                 String    @id @default(cuid())
+  householdId        String
+  name               String
+  age                Int
+  gender             String
+  category           String
+  checkedIn          Boolean   @default(false)
+  checkInTime        DateTime?
+  registrationNumber String    @unique
+  qrCode             String
+  household          Household @relation(fields: [householdId], references: [id], onDelete: Cascade)
+  prize              Prize?
+}
+
+model Prize {
+  id                  String       @id @default(cuid())
+  prizeName           String
+  winnerParticipantId String?      @unique
+  winner              Participant? @relation(fields: [winnerParticipantId], references: [id])
+  wonAt               DateTime?
+  createdAt           DateTime     @default(now())
+}
